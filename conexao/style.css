@@ -1,0 +1,139 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffe6f0; /* rosa claro */
+    color: #333;
+    padding: 20px;
+}
+
+/* Cabeçalhos */
+h1, h2, h3 {
+    color: #ff66a3; /* rosa vibrante, mas não escuro */
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Parágrafos */
+p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Links */
+a {
+    color: #ff66a3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Alertas de erro ou sucesso */
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 16px;
+}
+
+.alert.error {
+    background-color: #ffd1dc; /* rosa bem claro */
+    color: #d6336c; /* rosa médio */
+    border: 1px solid #ff99b3;
+}
+
+.alert.success {
+    background-color: #ffe6f0;
+    color: #ff3399;
+    border: 1px solid #ff99b3;
+}
+
+/* Formulários */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ff99b3;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #ff66a3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #ff3385;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ff99b3;
+    text-align: left;
+}
+
+th {
+    background-color: #ffb3c6; /* rosa claro */
+}
+
+/* Centralizar conteúdos principais */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 16px;
+}
+
+.alert.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
